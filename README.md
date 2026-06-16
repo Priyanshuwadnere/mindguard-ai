@@ -1,4 +1,4 @@
-# 🧠 MindGuard AI
+# 🧠 NeuroTrack – AI-Powered Student Mental Health Risk Assessment & Decision Support
 
 An end-to-end Machine Learning system for predicting student depression risk using lifestyle, academic, and wellbeing indicators.
 
